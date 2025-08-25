@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "898616563552",
+    "firebase_url": "https://practica-yfirebase-default-rtdb.firebaseio.com",
+    "project_id": "practica-yfirebase",
+    "storage_bucket": "practica-yfirebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:898616563552:android:1e3289b09c0476b9daf005",
+        "android_client_info": {
+          "package_name": "com.example.practicagooglemapsfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCg9-nbk3--PikY3vBg7Rz5Lb32HzrcGTw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
